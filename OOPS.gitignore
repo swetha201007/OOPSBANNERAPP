@@ -1,0 +1,5 @@
+#Complied Class File
+*.exe
+*.class
+*.log
+node_modules/
